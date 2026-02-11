@@ -16,8 +16,10 @@ function App() {
   const dispatch = useAppDispatch();
   const [value, setValue] = useState(0);
   const [open, setOpen] = useState(false);
+  
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
+
   const handleChange = (event: React.SyntheticEvent, newValue: number) => {
     setValue(newValue);
   };
